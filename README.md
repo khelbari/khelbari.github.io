@@ -1,3 +1,2 @@
 # Khelbari
-Static site: home, store, privacy policy, and `app-ads.txt`.
-Before publishing, replace `CONTACT_EMAIL` and the `pub-XXXXXXXXXXXXXXXX` AdMob publisher ID in `app-ads.txt`.
+Static site for Khelbari: `/`, `/store/`, `/privacy/`, and `app-ads.txt` at the root.
