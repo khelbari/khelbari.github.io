@@ -53,3 +53,4 @@ footer a:hover{color:var(--accent)}
 .card.featured{display:flex;gap:1.4rem;align-items:flex-start}
 .card.featured .body{flex:1}
 @media (max-width:560px){.card.featured{flex-direction:column;align-items:center;text-align:center}.card.featured .game-icon{margin:0 auto 1rem}}
+.card ul{margin:.4rem 0 1rem;padding-left:1.25rem}.card li{margin:.2rem 0}
