@@ -54,3 +54,129 @@ footer a:hover{color:var(--accent)}
 .card.featured .body{flex:1}
 @media (max-width:560px){.card.featured{flex-direction:column;align-items:center;text-align:center}.card.featured .game-icon{margin:0 auto 1rem}}
 .card ul{margin:.4rem 0 1rem;padding-left:1.25rem}.card li{margin:.2rem 0}
+
+
+
+.store-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,230px));gap:1rem;align-items:stretch;align-content:start;justify-content:start}
+.store-grid .card{position:relative;margin:0;padding:0;overflow:hidden;background:#111;border:0;border-radius:10px;display:block;height:100%;box-shadow:0 10px 24px rgba(0,0,0,.28);text-decoration:none;color:#fff}
+.store-grid .card:hover{transform:scale(1.03);box-shadow:0 16px 32px rgba(0,0,0,.38);z-index:1}
+.store-grid .game-icon{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:0;margin:0;box-shadow:none;display:block}
+.store-grid .poster-meta{position:absolute;left:0;right:0;bottom:0;padding:2.4rem .8rem .8rem;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.45) 55%,transparent 100%);display:flex;flex-direction:column;align-items:center;gap:.4rem;text-align:center}
+.store-grid .poster-meta h2{margin:0;padding:0;color:#fff;font-size:1.02rem;line-height:1.2;text-align:center;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.store-grid .poster-action{display:inline-flex;align-items:center;gap:.35rem;color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.store-grid .poster-action::before{display:none;content:"";width:11px;height:11px;background:currentColor;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='black' d='M7 1h2v7.2l2.6-2.6 1.4 1.4L8 12 3 7l1.4-1.4L7 8.2V1zM2 13h12v2H2z'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='black' d='M7 1h2v7.2l2.6-2.6 1.4 1.4L8 12 3 7l1.4-1.4L7 8.2V1zM2 13h12v2H2z'/></svg>") center/contain no-repeat}
+.store-grid .poster-action.soon{color:#e5e7eb;font-weight:600}
+.store-grid .poster-action.soon::before{content:none}
+@media (max-width:560px){
+  .store-grid{grid-template-columns:1fr 1fr;gap:.7rem;align-items:stretch;align-content:start}
+  .store-grid .poster-meta{padding:2rem .65rem .65rem}
+  .store-grid .poster-meta h2{font-size:.92rem}
+  .store-grid .poster-action{font-size:.74rem}
+}
+
+.store-grid .dl-icon{display:block;flex:none}
+
+.home-posters{justify-content:center;grid-template-columns:repeat(2,minmax(0,230px));scroll-margin-top:6rem}
+.home-posters .card{scroll-margin-top:6rem}
+.about-card{margin-top:1.35rem}
+
+
+/* ================= Premium editorial look ================= */
+@font-face{font-family:"Instrument Serif";src:url("fonts/instrument-serif-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("fonts/instrument-serif-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("fonts/instrument-sans.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{--paper:#f3f0ea;--ink-p:#161513;--body-p:#3d3a35;--muted-p:#6b665e;--line-p:#dcd6cb;--coal:#121110}
+body{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink-p);line-height:1.6;-webkit-font-smoothing:antialiased}
+
+/* header */
+.topbar{background:rgba(243,240,234,.88);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line-p)}
+.topbar .wrap{max-width:1200px;padding:1.15rem 2.5rem}
+.logo-img{height:30px}
+nav{gap:2rem}
+nav a{color:var(--muted-p);font-weight:500;font-size:.92rem;letter-spacing:.01em;padding:.2rem 0;border-bottom:1px solid transparent}
+nav a:hover{color:var(--ink-p)}
+nav a.active{color:var(--ink-p);border-color:var(--ink-p)}
+
+/* home */
+.home main{max-width:1200px;margin:0 auto;padding:0 2.5rem}
+.showcase{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4rem;align-items:center;padding:5.5rem 0 5.5rem}
+.intro h1{margin:0;font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(3.4rem,6.6vw,6rem);line-height:.98;letter-spacing:-.02em;color:var(--ink-p)}
+.intro h1 em{font-style:italic}
+.lede{margin:1.8rem 0 0;max-width:24rem;font-size:1.15rem;line-height:1.55;color:var(--body-p)}
+.home .home-posters{grid-template-columns:repeat(2,300px);gap:1.5rem;justify-content:end}
+.store-grid .card{box-shadow:0 1px 2px rgba(22,21,19,.10),0 14px 28px -10px rgba(22,21,19,.28),0 36px 64px -24px rgba(22,21,19,.30)}
+.store-grid .card:hover{transform:translateY(-4px) scale(1.01);box-shadow:0 2px 4px rgba(22,21,19,.10),0 20px 36px -10px rgba(22,21,19,.30),0 48px 80px -24px rgba(22,21,19,.34)}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4rem;border-top:1px solid var(--line-p);padding:3rem 0 5.5rem}
+.about h2{margin:0;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:2.1rem;line-height:1.1;letter-spacing:-.01em}
+.about p{margin:0;width:min(624px,100%);font-size:1.15rem;line-height:1.6;color:var(--body-p)}
+
+/* footer */
+footer{background:var(--coal);color:#a39e95;padding:0}
+.foot-wrap{max-width:1200px;margin:0 auto;padding:2.4rem 2.5rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+footer .f-logo{height:auto;max-height:24px;margin:0;opacity:.92}
+.foot-links{font-size:.88rem;letter-spacing:.01em}
+footer a{color:#e8e4dc}
+footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* text pages */
+.page-head{max-width:1200px;margin:0 auto;padding:4.5rem 2.5rem 2.6rem;border-bottom:1px solid var(--line-p)}
+.page-head h1{margin:0;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.02em}
+.page-head p{margin:1rem 0 0;font-size:1.15rem;color:var(--body-p)}
+.page-head .btn{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.8rem;background:var(--ink-p);color:var(--paper);font-weight:500;font-size:.95rem;letter-spacing:.01em;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;box-shadow:none;transition:background .2s,transform .2s}
+.page-head .btn::after{content:"\2192";font-size:1rem;line-height:1}
+.page-head .btn:hover{background:#34312c;transform:none}
+.text-page main{max-width:1200px;margin:0 auto;padding:3rem 2.5rem 5.5rem}
+.text-page .card{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;margin:0;max-width:42rem;color:var(--body-p);font-size:1.05rem;line-height:1.75}
+.text-page .card:hover{transform:none;box-shadow:none}
+.text-page .card h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:2rem;letter-spacing:-.01em;color:var(--ink-p);margin:0 0 .6rem}
+.text-page .card h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:1.6rem;letter-spacing:-.005em;color:var(--ink-p);margin:2.4rem 0 .5rem}
+.text-page .card .muted{color:var(--muted-p)}
+.text-page .card a{color:var(--ink-p);text-decoration:underline;text-decoration-color:#b3ab9d;text-underline-offset:3px}
+.text-page .card a:hover{text-decoration-color:var(--ink-p)}
+.text-page .card li::marker{color:var(--muted-p)}
+
+@media (max-width:1100px) and (min-width:861px){
+  .showcase{gap:2.5rem}
+  .home .home-posters{grid-template-columns:repeat(2,250px);gap:1.2rem}
+  .about p{width:524px}
+}
+@media (max-width:860px){
+  .showcase{grid-template-columns:1fr;gap:2.6rem;padding:3.2rem 0 3.4rem}
+  .home .home-posters{grid-template-columns:repeat(2,minmax(0,300px));justify-content:start}
+  .about{grid-template-columns:1fr;gap:1rem;padding:2.4rem 0 3.6rem}
+  .about p{width:auto;max-width:36rem}
+}
+@media (max-width:560px){
+  .topbar .wrap{padding:.85rem 1.15rem .7rem;justify-content:center;flex-wrap:wrap;gap:.45rem}
+  .logo-img{height:26px;max-width:70vw}
+  nav{width:100%;gap:1.3rem;flex-wrap:nowrap;justify-content:center}
+  nav a{font-size:.82rem;white-space:nowrap}
+  .home main{padding:0 1.15rem}
+  .showcase{padding:2.4rem 0 2.6rem;gap:2rem}
+  .intro h1{font-size:clamp(2.7rem,12.4vw,3.3rem)}
+  .lede{margin-top:1.2rem;font-size:1.02rem}
+  .home .home-posters{grid-template-columns:1fr 1fr;gap:.8rem}
+  .about h2{font-size:1.8rem}
+  .about p{font-size:1.02rem}
+  .foot-wrap{padding:2rem 1.15rem;flex-direction:column;align-items:flex-start;gap:1rem}
+  .page-head{padding:2.6rem 1.15rem 1.8rem}
+  .page-head h1{font-size:2.8rem}
+  .page-head p{font-size:1.02rem}
+  .text-page main{padding:2rem 1.15rem 3.6rem}
+  .text-page .card{font-size:1rem}
+  .text-page .card h3{font-size:1.45rem}
+}
+
+/* text pages: left-aligned editorial reading column */
+.text-page .page-head,.text-page main{max-width:860px}
+.page-head{border-bottom:0;padding-bottom:0}
+.page-head h1,.page-head p{text-align:left}
+.text-page main{padding-top:2.4rem}
+.text-page .card{border-top:1px solid var(--line-p);padding-top:2.2rem;max-width:none}
+@media (max-width:560px){
+  .text-page main{padding-top:1.6rem}
+  .text-page .card{padding-top:1.6rem}
+}
+/* flex column body: auto side margins stop items stretching, so force full width */
+.text-page .page-head,.text-page main,.home main{width:100%}
